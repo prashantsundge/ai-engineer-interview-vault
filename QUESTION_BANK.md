@@ -1,10 +1,83 @@
 # Question Bank
 
-107 questions pulled from the interview notes in this vault (folder `09-company-interview-transcripts` and the architect-round prep), grouped by topic (topics were assigned by keyword, so a few rows may sit in the wrong group). Company names are replaced with labels.
+149 questions: 10 confirmed as asked in live interviews, 32 from a last-hour revision set, and 107 pulled from the interview notes in this vault (folder `09-company-interview-transcripts` and the architect-round prep), grouped by topic (topics were assigned by keyword, so a few rows may sit in the wrong group). Company names are replaced with labels.
 
 > **Status column:** `asked` means the question was put to me in a real interview. `expected` means it came up while preparing for that company. Every row starts as `?` until confirmed.
 
-## Topic spread
+## Asked in live interviews (confirmed)
+
+Full answers: [`09-company-interview-transcripts/company-f-live-interview/asked-questions-and-answers.md`](09-company-interview-transcripts/company-f-live-interview/asked-questions-and-answers.md)
+
+| # | Question | Topic | Source | Status |
+| ---: | --- | --- | --- | :---: |
+| 1 | Walk me through your background and the AI work you have been doing most recently. | Leadership & behavioural | Company F (live round) | asked |
+| 2 | Coding: write a function that returns the top-k most similar documents to a query embedding using cosine similarity. | Python & SQL | Company F (online assessment) | asked |
+| 3 | What are the main techniques for mitigating bias in LLMs during training and inference? How would you implement bias detection and mitigation in production? | Guardrails, governance & security | Company F (online assessment) | asked |
+| 4 | How did you implement hybrid retrieval with semantic search, BM25 and re-ranking? How did you balance the methods and what metrics did you use? | RAG & retrieval | Company F (online assessment) | asked |
+| 5 | Explain prompt engineering and three advanced techniques. When would you use few-shot versus zero-shot? | LLM fundamentals & prompting | Company F (online assessment) | asked |
+| 6 | Take me through your actual retrieval pipeline. How did you measure and tune it, and what failed before it worked? | RAG & retrieval | Company F (live round) | asked |
+| 7 | Describe an end-to-end scenario from your project across the model, orchestration, integration, security and governance layers. | System design & architecture | Company F (live round) | asked |
+| 8 | How would you develop and implement GenAI solutions using frameworks like LangChain and LangGraph? | Agents & orchestration | Company F (live round) | asked |
+| 9 | How would you integrate AI solutions with enterprise applications, APIs and data platforms? | System design & architecture | Company F (live round) | asked |
+| 10 | How have you worked with Azure AI Foundry, and how would you deploy a GenAI application on Azure? (asked in almost every interview) | Cloud, MLOps & deployment | Across interviews | asked |
+
+## Prep questions (last-hour revision set)
+
+These came up while preparing, so they are marked `expected`.
+
+### RAG & retrieval
+
+| # | Question | Status |
+| ---: | --- | :---: |
+| 1 | Why RAG instead of fine-tuning? | expected |
+| 2 | What is chunking, and which chunking strategy do you prefer for enterprise documents? | expected |
+| 3 | What is an embedding? What is cosine similarity? | expected |
+| 4 | What is hybrid search, and why use BM25 with vector search? | expected |
+| 5 | What is reranking? Why not use a cross-encoder for the entire database? | expected |
+| 6 | How do you handle large documents, duplicate documents and deleted source documents? | expected |
+| 7 | How do you handle low-confidence answers? | expected |
+| 8 | Why did you choose your vector database? | expected |
+| 9 | How do you handle security in RAG? | expected |
+| 10 | What if the chatbot gives wrong answers? | expected |
+
+### Agents & orchestration
+
+| # | Question | Status |
+| ---: | --- | :---: |
+| 1 | What is LangGraph, and why use it? | expected |
+| 2 | What is the difference between a workflow and an agent? | expected |
+| 3 | What is tool calling? | expected |
+| 4 | How would you build an enterprise AI chatbot? | expected |
+
+### Azure AI Foundry
+
+| # | Question | Status |
+| ---: | --- | :---: |
+| 1 | What is Azure AI Foundry (Microsoft Foundry) and what does it provide? | expected |
+| 2 | Is Azure OpenAI the same as AI Foundry? | expected |
+| 3 | What is a Foundry project? What is the Model Catalog? | expected |
+| 4 | What factors do you consider when selecting a model? | expected |
+| 5 | What does deploying a model mean? What is an endpoint? What is inference? | expected |
+| 6 | What is Azure AI Search? What is an index? What is semantic ranking? | expected |
+| 7 | What is Foundry Agent Service, and what tools can agents use? What is a hosted agent? | expected |
+| 8 | How would you use LangGraph with Azure? | expected |
+| 9 | What is Managed Identity and why is it better than API keys? | expected |
+| 10 | How would you secure a RAG application on Azure? | expected |
+| 11 | What would you monitor in production? | expected |
+| 12 | Where can you deploy an AI application on Azure, and which option would you choose? | expected |
+
+### Agent evaluation
+
+| # | Question | Status |
+| ---: | --- | :---: |
+| 1 | What do we evaluate in an AI agent? | expected |
+| 2 | How do you evaluate an AI agent? (rule-based checks, LLM-as-a-judge, trajectory evaluation, human review, regression sets) | expected |
+| 3 | Which metrics matter: task success, tool selection accuracy, argument accuracy, groundedness, latency, cost? | expected |
+| 4 | Which tools do you use for agent evaluation (LangSmith, Ragas, DeepEval, Phoenix, Promptfoo) and for what? | expected |
+| 5 | What is the difference between offline and online evaluation? | expected |
+| 6 | What would your evaluation dashboard look like? | expected |
+
+## Topic spread (first 107 questions)
 
 | Topic | Questions | Share |
 | --- | ---: | ---: |
